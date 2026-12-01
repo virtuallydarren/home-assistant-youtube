@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -111,6 +111,19 @@
     },
     {
       "icon": "🐦",
+      "title": "EARLY MORNING WILD WETLAND BIRD WALK",
+      "location": "Brownsea Island",
+      "date": "SAT 23 OCT",
+      "time": "07:15 to 09:45",
+      "why": "Visually strong event with good photography potential.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island/events/c45b3506-bf50-4384-a864-d53fb066bbb3",
+      "source": "National Trust Brownsea",
+      "category": "wildlife",
+      "distance_miles": 1.7
+    },
+    {
+      "icon": "🐦",
       "title": "OPTICRON OPTICS TRY AND BUY EVENT",
       "location": "Chesil",
       "date": "SAT 05 DEC",
@@ -118,19 +131,6 @@
       "why": "Visually strong event with good photography potential.",
       "lens_fit": "Very good for 600mm",
       "url": "https://www.dorsetwildlifetrust.org.uk/events/2026-12-05-opticron-optics-try-and-buy-event",
-      "source": "Dorset Wildlife Trust",
-      "category": "wildlife",
-      "distance_miles": 24.0
-    },
-    {
-      "icon": "🐦",
-      "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
-      "location": "Chesil",
-      "date": "SAT 05 DEC",
-      "time": "10:00am - 3:00pm",
-      "why": "Visually strong event with good photography potential.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
@@ -165,7 +165,7 @@
       "name": "Compton Abbas Airfield",
       "url": "https://www.comptonairfield.com/events/",
       "status": "ok",
-      "events_found": 23
+      "events_found": 28
     },
     {
       "name": "Swanage Railway",
