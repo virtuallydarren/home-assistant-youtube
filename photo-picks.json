@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -43,34 +43,6 @@
       "distance_miles": 8.3
     },
     {
-      "icon": "📷",
-      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
-      "location": "Chesil",
-      "date": "THU 14 JAN",
-      "time": "10:00am - 4:00pm",
-      "why": "Photography-focused event.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/events/2027-01-14-wildlife-photography-exhibition",
-      "source": "Dorset Wildlife Trust",
-      "category": "wildlife",
-      "distance_miles": 24.0
-    }
-  ],
-  "reserves": [
-    {
-      "icon": "📷",
-      "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
-      "location": "Chesil",
-      "date": "THU 14 JAN",
-      "time": "10:00am - 4:00pm",
-      "why": "Photography-focused event.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
-      "source": "Dorset Wildlife Trust",
-      "category": "wildlife",
-      "distance_miles": 24.0
-    },
-    {
       "icon": "🐦",
       "title": "BUDDING BIRDERS FREE WINTER BIRD WALK",
       "location": "Chesil",
@@ -82,7 +54,9 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    },
+    }
+  ],
+  "reserves": [
     {
       "icon": "🐦",
       "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
@@ -108,6 +82,32 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 23.1
+    },
+    {
+      "icon": "📷",
+      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
+      "location": "Chesil",
+      "date": "THU 14 JAN",
+      "time": "10:00am - 4:00pm",
+      "why": "Photography-focused event.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.dorsetwildlifetrust.org.uk/events/2027-01-14-wildlife-photography-exhibition",
+      "source": "Dorset Wildlife Trust",
+      "category": "wildlife",
+      "distance_miles": 24.0
+    },
+    {
+      "icon": "📷",
+      "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
+      "location": "Chesil",
+      "date": "THU 14 JAN",
+      "time": "10:00am - 4:00pm",
+      "why": "Photography-focused event.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
+      "source": "Dorset Wildlife Trust",
+      "category": "wildlife",
+      "distance_miles": 24.0
     },
     {
       "icon": "🐦",
@@ -165,7 +165,7 @@
       "name": "Compton Abbas Airfield",
       "url": "https://www.comptonairfield.com/events/",
       "status": "ok",
-      "events_found": 28
+      "events_found": 29
     },
     {
       "name": "Swanage Railway",
