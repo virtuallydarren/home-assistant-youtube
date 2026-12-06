@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -20,7 +20,7 @@
       "icon": "🐦",
       "title": "WINTER SAFARI CRUISES",
       "location": "Poole Quay",
-      "date": "SUN 06 DEC",
+      "date": "SAT 12 DEC",
       "time": "",
       "why": "Visually strong event with good photography potential.",
       "lens_fit": "Good long-lens opportunity",
@@ -50,7 +50,7 @@
       "time": "9:00am - 10:00am",
       "why": "Visually strong event with good photography potential.",
       "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
+      "url": "https://www.dorsetwildlifetrust.org.uk/index%2Ephp/wildchesilcentre",
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
@@ -91,7 +91,7 @@
       "time": "10:00am - 4:00pm",
       "why": "Photography-focused event.",
       "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
+      "url": "https://www.dorsetwildlifetrust.org.uk/index%2Ephp/wildchesilcentre",
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
@@ -111,13 +111,13 @@
     },
     {
       "icon": "🐦",
-      "title": "OPTICRON OPTICS TRY AND BUY EVENT",
+      "title": "CHESIL WINTER BIRD WALK",
       "location": "Chesil",
-      "date": "SAT 05 DEC",
-      "time": "10:00am - 3:00pm",
+      "date": "MON 28 DEC",
+      "time": "12:00pm - 1:30pm",
       "why": "Visually strong event with good photography potential.",
       "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/events/2026-12-05-opticron-optics-try-and-buy-event",
+      "url": "https://www.dorsetwildlifetrust.org.uk/events/2026-12-28-chesil-winter-bird-walk",
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
@@ -126,11 +126,11 @@
       "icon": "🐦",
       "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
       "location": "Chesil",
-      "date": "SAT 05 DEC",
-      "time": "10:00am - 3:00pm",
+      "date": "MON 28 DEC",
+      "time": "12:00pm - 1:30pm",
       "why": "Visually strong event with good photography potential.",
       "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
+      "url": "https://www.dorsetwildlifetrust.org.uk/index%2Ephp/wildchesilcentre",
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
@@ -153,7 +153,7 @@
       "name": "Dorset Wildlife Trust",
       "url": "https://www.dorsetwildlifetrust.org.uk/events",
       "status": "ok",
-      "events_found": 17
+      "events_found": 16
     },
     {
       "name": "Durlston Country Park",
@@ -165,7 +165,7 @@
       "name": "Compton Abbas Airfield",
       "url": "https://www.comptonairfield.com/events/",
       "status": "ok",
-      "events_found": 29
+      "events_found": 28
     },
     {
       "name": "Swanage Railway",
@@ -177,7 +177,7 @@
       "name": "The Tank Museum",
       "url": "https://tankmuseum.org/events/",
       "status": "ok",
-      "events_found": 10
+      "events_found": 9
     },
     {
       "name": "Visit Dorset - Nature",
