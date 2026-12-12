@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -20,7 +20,7 @@
       "icon": "🐦",
       "title": "WINTER SAFARI CRUISES",
       "location": "Poole Quay",
-      "date": "SAT 12 DEC",
+      "date": "WED 16 DEC",
       "time": "",
       "why": "Visually strong event with good photography potential.",
       "lens_fit": "Good long-lens opportunity",
@@ -28,19 +28,6 @@
       "source": "Birds of Poole Harbour",
       "category": "other",
       "distance_miles": 0.2
-    },
-    {
-      "icon": "📸",
-      "title": "TANKMAS",
-      "location": "Bovington",
-      "date": "FRI 11 DEC",
-      "time": "",
-      "why": "Historic vehicle/action subject with strong photography potential.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://tankmuseum.org/events/tankmas",
-      "source": "The Tank Museum",
-      "category": "heritage",
-      "distance_miles": 10.9
     },
     {
       "icon": "📷",
@@ -54,9 +41,7 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    }
-  ],
-  "reserves": [
+    },
     {
       "icon": "📷",
       "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
@@ -69,7 +54,9 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    },
+    }
+  ],
+  "reserves": [
     {
       "icon": "🐦",
       "title": "CHESIL WINTER BIRD WALK",
@@ -131,6 +118,19 @@
       "why": "Visually strong event with good photography potential.",
       "lens_fit": "Very good for 600mm",
       "url": "https://www.dorsetwildlifetrust.org.uk/events/2027-01-09-budding-birders-free-winter-bird-walk",
+      "source": "Dorset Wildlife Trust",
+      "category": "wildlife",
+      "distance_miles": 24.0
+    },
+    {
+      "icon": "🐦",
+      "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
+      "location": "Chesil",
+      "date": "SAT 09 JAN",
+      "time": "10:00am - 11:00am",
+      "why": "Visually strong event with good photography potential.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
