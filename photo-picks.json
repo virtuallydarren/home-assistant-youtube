@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -97,19 +97,6 @@
       "distance_miles": 24.0
     },
     {
-      "icon": "🐦",
-      "title": "EARLY MORNING WILD WETLAND BIRD WALK",
-      "location": "Brownsea Island",
-      "date": "SAT 23 OCT",
-      "time": "07:15 to 09:45",
-      "why": "Visually strong event with good photography potential.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island/events/c45b3506-bf50-4384-a864-d53fb066bbb3",
-      "source": "National Trust Brownsea",
-      "category": "wildlife",
-      "distance_miles": 1.7
-    },
-    {
       "icon": "🐬",
       "title": "SEA WATCH AT PORTLAND BILL",
       "location": "Portland",
@@ -121,6 +108,19 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 23.1
+    },
+    {
+      "icon": "🐦",
+      "title": "EARLY MORNING WILD WETLAND BIRD WALK",
+      "location": "Brownsea Island",
+      "date": "SAT 23 OCT",
+      "time": "07:15 to 09:45",
+      "why": "Visually strong event with good photography potential.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island/events/c45b3506-bf50-4384-a864-d53fb066bbb3",
+      "source": "National Trust Brownsea",
+      "category": "wildlife",
+      "distance_miles": 1.7
     },
     {
       "icon": "🐦",
