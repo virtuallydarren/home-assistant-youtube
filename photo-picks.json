@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -15,19 +15,6 @@
       "source": "Birds of Poole Harbour",
       "category": "wildlife",
       "distance_miles": 0.0
-    },
-    {
-      "icon": "🐦",
-      "title": "WINTER SAFARI CRUISES",
-      "location": "Poole Quay",
-      "date": "SAT 19 DEC",
-      "time": "",
-      "why": "Visually strong event with good photography potential.",
-      "lens_fit": "Good long-lens opportunity",
-      "url": "https://www.birdsofpooleharbourbookings.co.uk/event/winter-safari-cruises-2026",
-      "source": "Birds of Poole Harbour",
-      "category": "other",
-      "distance_miles": 0.2
     },
     {
       "icon": "🐦",
@@ -54,9 +41,7 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    }
-  ],
-  "reserves": [
+    },
     {
       "icon": "📷",
       "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
@@ -69,6 +54,21 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
+    }
+  ],
+  "reserves": [
+    {
+      "icon": "📷",
+      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
+      "location": "Weymouth and Portland",
+      "date": "THU 14 JAN",
+      "time": "",
+      "why": "Photography-focused event.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.visit-dorset.com/event/wildlife-photography-exhibition/408486301/",
+      "source": "Visit Dorset - Art",
+      "category": "wildlife",
+      "distance_miles": 21.7
     },
     {
       "icon": "🐦",
@@ -159,7 +159,7 @@
       "name": "Durlston Country Park",
       "url": "https://www.durlston.co.uk/events.aspx",
       "status": "ok",
-      "events_found": 31
+      "events_found": 29
     },
     {
       "name": "Compton Abbas Airfield",
