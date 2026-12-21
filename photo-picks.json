@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -30,47 +30,6 @@
       "distance_miles": 21.7
     },
     {
-      "icon": "📷",
-      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
-      "location": "Chesil",
-      "date": "THU 14 JAN",
-      "time": "10:00am - 4:00pm",
-      "why": "Photography-focused event.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/events/2027-01-14-wildlife-photography-exhibition",
-      "source": "Dorset Wildlife Trust",
-      "category": "wildlife",
-      "distance_miles": 24.0
-    },
-    {
-      "icon": "📷",
-      "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
-      "location": "Chesil",
-      "date": "THU 14 JAN",
-      "time": "10:00am - 4:00pm",
-      "why": "Photography-focused event.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
-      "source": "Dorset Wildlife Trust",
-      "category": "wildlife",
-      "distance_miles": 24.0
-    }
-  ],
-  "reserves": [
-    {
-      "icon": "📷",
-      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
-      "location": "Weymouth and Portland",
-      "date": "THU 14 JAN",
-      "time": "",
-      "why": "Photography-focused event.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.visit-dorset.com/event/wildlife-photography-exhibition/408486301/",
-      "source": "Visit Dorset - Art",
-      "category": "wildlife",
-      "distance_miles": 21.7
-    },
-    {
       "icon": "🐦",
       "title": "CHESIL WINTER BIRD WALK",
       "location": "Chesil",
@@ -95,6 +54,47 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
+    }
+  ],
+  "reserves": [
+    {
+      "icon": "📷",
+      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
+      "location": "Chesil",
+      "date": "THU 14 JAN",
+      "time": "10:00am - 4:00pm",
+      "why": "Photography-focused event.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.dorsetwildlifetrust.org.uk/events/2027-01-14-wildlife-photography-exhibition",
+      "source": "Dorset Wildlife Trust",
+      "category": "wildlife",
+      "distance_miles": 24.0
+    },
+    {
+      "icon": "📷",
+      "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
+      "location": "Chesil",
+      "date": "THU 14 JAN",
+      "time": "10:00am - 4:00pm",
+      "why": "Photography-focused event.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
+      "source": "Dorset Wildlife Trust",
+      "category": "wildlife",
+      "distance_miles": 24.0
+    },
+    {
+      "icon": "📷",
+      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
+      "location": "Weymouth and Portland",
+      "date": "THU 14 JAN",
+      "time": "",
+      "why": "Photography-focused event.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.visit-dorset.com/event/wildlife-photography-exhibition/408486301/",
+      "source": "Visit Dorset - Art",
+      "category": "wildlife",
+      "distance_miles": 21.7
     },
     {
       "icon": "🐬",
@@ -141,7 +141,7 @@
       "name": "Birds of Poole Harbour",
       "url": "https://www.birdsofpooleharbourbookings.co.uk/",
       "status": "ok",
-      "events_found": 15
+      "events_found": 14
     },
     {
       "name": "National Trust Brownsea",
@@ -159,7 +159,7 @@
       "name": "Durlston Country Park",
       "url": "https://www.durlston.co.uk/events.aspx",
       "status": "ok",
-      "events_found": 29
+      "events_found": 26
     },
     {
       "name": "Compton Abbas Airfield",
@@ -189,13 +189,13 @@
       "name": "Visit Dorset - Art",
       "url": "https://www.visit-dorset.com/whats-on/art-events/",
       "status": "ok",
-      "events_found": 11
+      "events_found": 12
     },
     {
       "name": "Visit Dorset - Sport",
       "url": "https://www.visit-dorset.com/whats-on/sporting-events/",
       "status": "ok",
-      "events_found": 11
+      "events_found": 5
     }
   ],
   "sources": [
