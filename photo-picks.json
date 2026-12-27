@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -15,19 +15,6 @@
       "source": "Birds of Poole Harbour",
       "category": "wildlife",
       "distance_miles": 0.0
-    },
-    {
-      "icon": "🐦",
-      "title": "CHESIL WINTER BIRD WALK",
-      "location": "Weymouth and Portland",
-      "date": "MON 28 DEC",
-      "time": "",
-      "why": "Visually strong event with good photography potential.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.visit-dorset.com/event/chesil-winter-bird-walk/408739301/",
-      "source": "Visit Dorset - Nature",
-      "category": "wildlife",
-      "distance_miles": 21.7
     },
     {
       "icon": "📷",
@@ -54,21 +41,6 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    }
-  ],
-  "reserves": [
-    {
-      "icon": "📷",
-      "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
-      "location": "Weymouth and Portland",
-      "date": "THU 14 JAN",
-      "time": "",
-      "why": "Photography-focused event.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.visit-dorset.com/event/wildlife-photography-exhibition/408486301/",
-      "source": "Visit Dorset - Art",
-      "category": "wildlife",
-      "distance_miles": 21.7
     },
     {
       "icon": "🐦",
@@ -82,7 +54,9 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    },
+    }
+  ],
+  "reserves": [
     {
       "icon": "🐦",
       "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
@@ -134,6 +108,32 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
+    },
+    {
+      "icon": "🐬",
+      "title": "DOLPHINS AND THE DEEP BLUE SEA",
+      "location": "Durlston Country Park",
+      "date": "THU 31 DEC",
+      "time": "10:30 - 11:30",
+      "why": "Dolphins; strong long-lens subject.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.durlston.co.uk/events.aspx",
+      "source": "Durlston Country Park",
+      "category": "wildlife",
+      "distance_miles": 8.3
+    },
+    {
+      "icon": "🐦",
+      "title": "EARLY MORNING WILD WETLAND BIRD WALK",
+      "location": "Brownsea Island",
+      "date": "SAT 23 OCT",
+      "time": "07:15 to 09:45",
+      "why": "Visually strong event with good photography potential.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.nationaltrust.org.uk/visit/dorset/brownsea-island/events/c45b3506-bf50-4384-a864-d53fb066bbb3",
+      "source": "National Trust Brownsea",
+      "category": "wildlife",
+      "distance_miles": 1.7
     }
   ],
   "source_health": [
@@ -159,13 +159,13 @@
       "name": "Durlston Country Park",
       "url": "https://www.durlston.co.uk/events.aspx",
       "status": "ok",
-      "events_found": 14
+      "events_found": 13
     },
     {
       "name": "Compton Abbas Airfield",
       "url": "https://www.comptonairfield.com/events/",
       "status": "ok",
-      "events_found": 32
+      "events_found": 35
     },
     {
       "name": "Swanage Railway",
@@ -182,20 +182,23 @@
     {
       "name": "Visit Dorset - Nature",
       "url": "https://www.visit-dorset.com/whats-on/nature-events/",
-      "status": "ok",
-      "events_found": 15
+      "status": "error",
+      "events_found": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.visit-dorset.com/whats-on/nature-events/"
     },
     {
       "name": "Visit Dorset - Art",
       "url": "https://www.visit-dorset.com/whats-on/art-events/",
-      "status": "ok",
-      "events_found": 12
+      "status": "error",
+      "events_found": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.visit-dorset.com/whats-on/art-events/"
     },
     {
       "name": "Visit Dorset - Sport",
       "url": "https://www.visit-dorset.com/whats-on/sporting-events/",
-      "status": "ok",
-      "events_found": 5
+      "status": "error",
+      "events_found": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.visit-dorset.com/whats-on/sporting-events/"
     }
   ],
   "sources": [
