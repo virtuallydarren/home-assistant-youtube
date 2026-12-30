@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -159,7 +159,7 @@
       "name": "Durlston Country Park",
       "url": "https://www.durlston.co.uk/events.aspx",
       "status": "ok",
-      "events_found": 8
+      "events_found": 6
     },
     {
       "name": "Compton Abbas Airfield",
@@ -195,7 +195,7 @@
       "name": "Visit Dorset - Sport",
       "url": "https://www.visit-dorset.com/whats-on/sporting-events/",
       "status": "ok",
-      "events_found": 5
+      "events_found": 11
     }
   ],
   "sources": [
