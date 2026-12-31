@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -15,6 +15,19 @@
       "source": "Birds of Poole Harbour",
       "category": "wildlife",
       "distance_miles": 0.0
+    },
+    {
+      "icon": "📷",
+      "title": "CURRENT AND UPCOMING EVENTS",
+      "location": "Durlston Country Park",
+      "date": "THU 31 DEC",
+      "time": "10:00 - 16:00",
+      "why": "Photography-focused event.",
+      "lens_fit": "Good long-lens opportunity",
+      "url": "https://www.durlston.co.uk/userfiles/files/Durlston-Events_Oct26-Apr27.pdf",
+      "source": "Durlston Country Park",
+      "category": "photography",
+      "distance_miles": 8.3
     },
     {
       "icon": "📷",
@@ -41,7 +54,9 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    },
+    }
+  ],
+  "reserves": [
     {
       "icon": "📷",
       "title": "WILDLIFE PHOTOGRAPHY EXHIBITION",
@@ -51,12 +66,10 @@
       "why": "Photography-focused event.",
       "lens_fit": "Very good for 600mm",
       "url": "https://www.visit-dorset.com/event/wildlife-photography-exhibition/408486301/",
-      "source": "Visit Dorset - Art",
+      "source": "Visit Dorset - Nature",
       "category": "wildlife",
       "distance_miles": 21.7
-    }
-  ],
-  "reserves": [
+    },
     {
       "icon": "🐬",
       "title": "SEA WATCH AT PORTLAND BILL",
@@ -95,19 +108,6 @@
       "source": "Dorset Wildlife Trust",
       "category": "wildlife",
       "distance_miles": 24.0
-    },
-    {
-      "icon": "🐬",
-      "title": "DOLPHINS AND THE DEEP BLUE SEA",
-      "location": "Durlston Country Park",
-      "date": "THU 31 DEC",
-      "time": "10:30 - 11:30",
-      "why": "Dolphins; strong long-lens subject.",
-      "lens_fit": "Very good for 600mm",
-      "url": "https://www.durlston.co.uk/events.aspx",
-      "source": "Durlston Country Park",
-      "category": "wildlife",
-      "distance_miles": 8.3
     },
     {
       "icon": "🐦",
@@ -159,13 +159,13 @@
       "name": "Durlston Country Park",
       "url": "https://www.durlston.co.uk/events.aspx",
       "status": "ok",
-      "events_found": 6
+      "events_found": 5
     },
     {
       "name": "Compton Abbas Airfield",
       "url": "https://www.comptonairfield.com/events/",
       "status": "ok",
-      "events_found": 32
+      "events_found": 35
     },
     {
       "name": "Swanage Railway",
