@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "area": "Poole/Dorset, UK",
   "radius_miles": 50,
   "picks": [
@@ -71,6 +71,32 @@
       "distance_miles": 23.1
     },
     {
+      "icon": "🐦",
+      "title": "BUDDING BIRDERS FREE WINTER BIRD WALK",
+      "location": "Chesil",
+      "date": "SAT 09 JAN",
+      "time": "10:00am - 11:00am",
+      "why": "Visually strong event with good photography potential.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.dorsetwildlifetrust.org.uk/events/2027-01-09-budding-birders-free-winter-bird-walk",
+      "source": "Dorset Wildlife Trust",
+      "category": "wildlife",
+      "distance_miles": 24.0
+    },
+    {
+      "icon": "🐦",
+      "title": "THE FINE FOUNDATION WILD CHESIL CENTRE",
+      "location": "Chesil",
+      "date": "SAT 09 JAN",
+      "time": "10:00am - 11:00am",
+      "why": "Visually strong event with good photography potential.",
+      "lens_fit": "Very good for 600mm",
+      "url": "https://www.dorsetwildlifetrust.org.uk/wildchesilcentre",
+      "source": "Dorset Wildlife Trust",
+      "category": "wildlife",
+      "distance_miles": 24.0
+    },
+    {
       "icon": "🦉",
       "title": "VICTORIAN DURLSTON EXHIBITION",
       "location": "Durlston Country Park",
@@ -101,32 +127,6 @@
       "title": "VICTORIAN DURLSTON EXHIBITION",
       "location": "Durlston Country Park",
       "date": "SAT 16 JAN",
-      "time": "10:00 - 16:00",
-      "why": "Owls; strong long-lens subject.",
-      "lens_fit": "Excellent for 600mm",
-      "url": "https://www.durlston.co.uk/events.aspx",
-      "source": "Durlston Country Park",
-      "category": "wildlife",
-      "distance_miles": 8.3
-    },
-    {
-      "icon": "🦉",
-      "title": "VICTORIAN DURLSTON EXHIBITION",
-      "location": "Durlston Country Park",
-      "date": "SUN 17 JAN",
-      "time": "10:00 - 16:00",
-      "why": "Owls; strong long-lens subject.",
-      "lens_fit": "Excellent for 600mm",
-      "url": "https://www.durlston.co.uk/events.aspx",
-      "source": "Durlston Country Park",
-      "category": "wildlife",
-      "distance_miles": 8.3
-    },
-    {
-      "icon": "🦉",
-      "title": "VICTORIAN DURLSTON EXHIBITION",
-      "location": "Durlston Country Park",
-      "date": "MON 18 JAN",
       "time": "10:00 - 16:00",
       "why": "Owls; strong long-lens subject.",
       "lens_fit": "Excellent for 600mm",
@@ -165,7 +165,7 @@
       "name": "Compton Abbas Airfield",
       "url": "https://www.comptonairfield.com/events/",
       "status": "ok",
-      "events_found": 14
+      "events_found": 7
     },
     {
       "name": "Swanage Railway",
